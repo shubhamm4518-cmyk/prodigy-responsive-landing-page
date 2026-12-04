@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Northline — Digital Product Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand">northline<span>.</span></a>
+
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Home / Hero -->
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow">Digital Product Studio</p>
+        <h1>Web interfaces built for clarity, speed, and longevity.</h1>
+        <p class="hero-description">
+          We partner with early-stage teams and growing companies to design and engineer
+          fast, accessible websites without unnecessary bloat.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Start a Project</a>
+          <a href="#projects" class="btn btn-ghost">View Selected Work</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div>
+          <p class="section-label">01 / About</p>
+          <h2>Small team. Focused craft.</h2>
+        </div>
+        <div class="about-body">
+          <p>
+            Northline is an independent frontend and design practice focused on practical
+            engineering. Rather than chasing short-lived trends, we build structured layouts,
+            maintainable codebases, and responsive experiences that work reliably across devices.
+          </p>
+          <div class="metrics">
+            <div class="metric">
+              <span class="metric-value">40+</span>
+              <span class="metric-label">Projects Shipped</span>
+            </div>
+            <div class="metric">
+              <span class="metric-value">98</span>
+              <span class="metric-label">Avg. Lighthouse Score</span>
+            </div>
+            <div class="metric">
+              <span class="metric-value">4 yrs</span>
+              <span class="metric-label">Focused Practice</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">02 / Services</p>
+          <h2>What we do</h2>
+        </div>
+        <div class="grid-3">
+          <article class="service-card">
+            <span class="card-index">01</span>
+            <h3>Interface Design</h3>
+            <p>
+              Clean design systems, clear visual hierarchy, and responsive layouts tailored
+              to how real users read and navigate on desktop and mobile.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <span class="card-index">02</span>
+            <h3>Frontend Engineering</h3>
+            <p>
+              Semantic HTML, modular CSS, and lightweight JavaScript crafted for fast load
+              times, accessibility, and effortless long-term maintenance.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <span class="card-index">03</span>
+            <h3>Performance Audits</h3>
+            <p>
+              Practical diagnostics and refactoring for existing websites to improve Core
+              Web Vitals, responsiveness, and overall usability.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">03 / Projects</p>
+          <h2>Selected work</h2>
+        </div>
+        <div class="grid-3">
+          <article class="project-card">
+            <div class="project-preview preview-1">
+              <span class="project-tag">Fintech</span>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <h3>LedgerFlow</h3>
+                <span>2026</span>
+              </div>
+              <p>
+                Marketing site and interactive pricing page for a B2B invoicing platform,
+                reducing bounce rate through cleaner information hierarchy.
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-preview preview-2">
+              <span class="project-tag">Architecture</span>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <h3>Karo Studio</h3>
+                <span>2025</span>
+              </div>
+              <p>
+                Editorial portfolio and project archive for an architectural firm featuring
+                fast responsive grids and typographic navigation.
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-preview preview-3">
+              <span class="project-tag">SaaS</span>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <h3>PulseDesk</h3>
+                <span>2025</span>
+              </div>
+              <p>
+                Documentation portal and product landing page rebuilt from scratch with
+                semantic markup and mobile-first navigation.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-grid">
+        <div class="contact-details">
+          <p class="section-label">04 / Contact</p>
+          <h2>Let’s discuss your project.</h2>
+          <p>
+            Have a website redesign or a new product launch in mind? Send a brief note
+            and we will respond within one business day.
+          </p>
+          <ul class="contact-list">
+            <li><strong>Email:</strong> hello@northline.studio</li>
+            <li><strong>Location:</strong> Mumbai, India (Remote Worldwide)</li>
+            <li><strong>Hours:</strong> Mon – Fri, 10:00 AM – 6:30 PM IST</li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Aarav Sharma" required>
+            <span class="error-message" id="name-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="aarav@company.com" required>
+            <span class="error-message" id="email-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Project Details</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us about your timeline and goals..." required></textarea>
+            <span class="error-message" id="message-error"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-container">
+      <p>&copy; 2026 Northline Studio. All rights reserved.</p>
+      <ul class="social-links">
+        <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://x.com" target="_blank" rel="noopener noreferrer">X / Twitter</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html> 
